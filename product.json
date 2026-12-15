@@ -1,0 +1,34 @@
+{
+  "name": "Plate Quorum",
+  "slug": "plate-quorum",
+  "job": "Reconcile figure callouts, captions and delivered artwork across chapters to produce an actionable list of mismatches before typesetting.",
+  "category": "Creative production",
+  "color": "#874129",
+  "tint": "#fbe9da",
+  "story": "As a production editor, you receive callouts for figures 3A and 3B, one combined caption for figure 3 and two files both labeled 3A. Ask the author to confirm panels and supply the missing artwork before changing any numbers.",
+  "tables": {
+    "callouts": "List mentions in manuscript order with chapter, positive integer figure, optional panel suffix and location.",
+    "captions": "Use the same chapter, figure and panel convention and add caption text. Blank panel denotes the entire figure.",
+    "artwork": "Use the same three keys and add the delivered file name in file. Keep duplicates visible in both inventories."
+  },
+  "method": "Normalize panel case and group by chapter, figure and panel. Count all three inventories independently, allowing repeated mentions. Mark missing and duplicate deliveries. If a whole figure and panel keys coexist, flag possible shared coverage without assuming equivalence. Track first mentions of each figure against the largest previous number in that chapter.",
+  "handoff": "The designer checks inventory for the affected files and captions. The firstMentions table points the editor to numbering reversals. Change a disputed panel key and rerun before renaming any assets.",
+  "limits": "One illustration may legitimately cover several panels. File names provide no evidence about image quality or caption accuracy.",
+  "checks": "Multiple callouts with one matching caption and file pass. Two delivered copies remain flagged. A first mention of 4 followed by 2 is out of order within the chapter.",
+  "pilot": "Compare against a completed illustrated manuscript. Count confirmed missing assets, ambiguous panel groupings and author queries saved.",
+  "review": {
+    "change": "A second inventory check applies the proposed numbers to a copy and pairs each result with its original warning row.",
+    "guide": "Compare wasOutOfOrder and nowOutOfOrder in renumberedReview. Use inventoryRow for panel questions and checkExternalCitations to find changed figure labels.",
+    "test": "Swapping figures 3 and 2 clears the order issue while inventory row 1 still reports duplicate artwork for panel A. Uncited figure 4 stays reserved.",
+    "limit": "This checks the supplied inventory only. Citations in surrounding prose and external publications still require a manual search."
+  },
+  "upgrade": {
+    "table": "numbering",
+    "title": "Preview a chapter renumbering",
+    "guide": "Review proposed numbers in first-mention order. Use edits to locate each affected inventory row. Apply a swap as a single coordinated change after resolving any open panel questions.",
+    "example": "In North, exchanging figures 3 and 2 would affect four callouts, two captions and three artwork rows. Both 3A files still need review.",
+    "change": "A chapter preview now traces simultaneous number changes across all three inventories while reserving uncited numbers.",
+    "limit": "The preview preserves the current pool of cited numbers. It cannot verify captions, file contents or citations outside the inventory."
+  },
+  "tip": "Read any whole-figure caption alongside the panel rows. Confirm with the editor which panels it covers before requesting additional captions."
+}

@@ -1,0 +1,89 @@
+{
+  "title": "An earlier figure mention surfaces",
+  "note": "A callout for figure 2 on page 5 now precedes figure 3 on page 7. The numbering warning clears and later mentions of figure 2 stay grouped.",
+  "input": {
+    "callouts": [
+      {
+        "chapter": "North",
+        "figure": 2,
+        "panel": "",
+        "location": "p. 5"
+      },
+      {
+        "chapter": "North",
+        "figure": 3,
+        "panel": "A",
+        "location": "p. 7"
+      },
+      {
+        "chapter": "North",
+        "figure": 3,
+        "panel": "b",
+        "location": "p. 8"
+      },
+      {
+        "chapter": "North",
+        "figure": 2,
+        "panel": "",
+        "location": "p. 9"
+      },
+      {
+        "chapter": "North",
+        "figure": 2,
+        "panel": "",
+        "location": "p. 11"
+      }
+    ],
+    "captions": [
+      {
+        "chapter": "North",
+        "figure": 3,
+        "panel": "",
+        "text": "Views of the quay"
+      },
+      {
+        "chapter": "North",
+        "figure": 2,
+        "panel": "",
+        "text": "The breakwater"
+      }
+    ],
+    "artwork": [
+      {
+        "chapter": "North",
+        "figure": 3,
+        "panel": "a",
+        "file": "quay-morning.tif"
+      },
+      {
+        "chapter": "North",
+        "figure": 3,
+        "panel": "A",
+        "file": "quay-dusk.tif"
+      },
+      {
+        "chapter": "North",
+        "figure": 2,
+        "panel": "",
+        "file": "stone.tif"
+      }
+    ]
+  },
+  "table": "firstMentions",
+  "expected": [
+    {
+      "chapter": "North",
+      "figure": 2,
+      "location": "p. 5",
+      "priorMaximum": 0,
+      "outOfOrder": false
+    },
+    {
+      "chapter": "North",
+      "figure": 3,
+      "location": "p. 7",
+      "priorMaximum": 2,
+      "outOfOrder": false
+    }
+  ]
+}

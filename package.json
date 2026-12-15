@@ -1,0 +1,19 @@
+{
+  "name": "plate-quorum",
+  "version": "0.2.0",
+  "description": "Reconcile figure callouts, captions and delivered artwork across chapters to produce an actionable list of mismatches before typesetting.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "plate-quorum": "cli.mjs"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs --check && node --test",
+    "demo": "node cli.mjs --demo"
+  }
+}

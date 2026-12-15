@@ -1,0 +1,62 @@
+{
+  "callouts": [
+    {
+      "chapter": "North",
+      "figure": 3,
+      "panel": "A",
+      "location": "p. 7"
+    },
+    {
+      "chapter": "North",
+      "figure": 3,
+      "panel": "b",
+      "location": "p. 8"
+    },
+    {
+      "chapter": "North",
+      "figure": 2,
+      "panel": "",
+      "location": "p. 9"
+    },
+    {
+      "chapter": "North",
+      "figure": 2,
+      "panel": "",
+      "location": "p. 11"
+    }
+  ],
+  "captions": [
+    {
+      "chapter": "North",
+      "figure": 3,
+      "panel": "",
+      "text": "Views of the quay"
+    },
+    {
+      "chapter": "North",
+      "figure": 2,
+      "panel": "",
+      "text": "The breakwater"
+    }
+  ],
+  "artwork": [
+    {
+      "chapter": "North",
+      "figure": 3,
+      "panel": "a",
+      "file": "quay-morning.tif"
+    },
+    {
+      "chapter": "North",
+      "figure": 3,
+      "panel": "A",
+      "file": "quay-dusk.tif"
+    },
+    {
+      "chapter": "North",
+      "figure": 2,
+      "panel": "",
+      "file": "stone.tif"
+    }
+  ]
+}
